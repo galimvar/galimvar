@@ -40,15 +40,62 @@ applications React, Node.js, Express et PostgreSQL.
 </td>
 </tr></table>
 
-## 📌 Projets épinglés
+## 📌 Projets
 
-- [Vi’Assist — Application pour les aidants](https://github.com/galimvar/viassist)
-  - [Mes pull requests (18)](https://github.com/galimvar/viassist/pulls?q=is%3Apr+author%3Agalimvar)
-- [La Remise — Gestion des stocks](https://github.com/Ekkrog/Adaremise)
-  - [Fonctionnalité de vente (PR #27)](https://github.com/Ekkrog/Adaremise/pull/27)
-  - [Suppression d’articles du panier (PR #31)](https://github.com/Ekkrog/Adaremise/pull/31)
-  - [Suivi des objets et connexion (PR #35)](https://github.com/Ekkrog/Adaremise/pull/35)
-- [Pokémon Java — Simulateur de combat](https://github.com/galimvar/pokemon_java)
+### [Vi’Assist](https://github.com/galimvar/viassist) · projet d’équipe (4 personnes)
+Application web qui centralise l’agenda et les échanges entre aidants et intervenants autour d’une personne en perte d’autonomie.
+
+**Mon rôle :** j’ai conçu et développé l’authentification et la gestion des droits, de bout en bout :
+- connexion par **JWT stocké en cookie `httpOnly`** (expiration après 2 h, déconnexion manuelle), mots de passe hachés avec **bcrypt** ;
+- **middleware Express** de contrôle d’accès basé sur 5 rôles (admin, intervenant, bénéficiaire, proche, invité) ;
+- **routes protégées côté React** (React Router) selon le rôle de l’utilisateur.
+
+**Stack :** React · Tailwind / DaisyUI · Node.js · Express · PostgreSQL
+→ [Mes pull requests (18)](https://github.com/galimvar/viassist/pulls?q=is%3Apr+author%3Agalimvar)
+
+### [La Remise](https://github.com/Ekkrog/Adaremise) · projet en binôme
+Application de gestion pour les bénévoles d’une ressourcerie : suivi des objets, gestion des stocks et caisse avec remises.
+
+**Mon rôle :**
+- **suivi des objets** : modification des objets et gestion de leurs statuts ;
+- **partie vente** : gestion du panier client et **application des remises** ;
+- écran d’accueil et parcours de connexion (interface).
+
+**Stack :** React · CSS · Node.js · Express · PostgreSQL
+→ Mes PR : [vente (#27)](https://github.com/Ekkrog/Adaremise/pull/27) · [suppression d’articles du panier (#31)](https://github.com/Ekkrog/Adaremise/pull/31) · [suivi des objets et connexion (#35)](https://github.com/Ekkrog/Adaremise/pull/35)
+
+### [AdaQuiz](https://github.com/galimvar/adaquiz) · projet en binôme · [▶ Démo](https://adaquiz-remy.netlify.app/)
+Un quiz Harry Potter pour les vrais fans : certaines questions sont difficiles si on n’a pas lu les livres.
+
+**Mon rôle :** j’ai développé le cœur du jeu en JavaScript vanilla :
+- chargement des questions depuis un fichier JSON avec **`fetch` + `async/await`** ;
+- affichage et validation des réponses par **manipulation du DOM** : bouton coloré selon la réponse, puis **modale** de retour ;
+- intégration **HTML/CSS responsive** (mobile et desktop) des écrans de questions.
+
+**Stack :** HTML5 · CSS3 · JavaScript (sans framework)
+
+### [AdaDataviz](https://github.com/galimvar/adataviz) · projet solo · [▶ Démo](https://adataviz-remy.netlify.app/)
+Tous les événements culturels de Loire-Atlantique, filtrables par date et par thématique.
+
+**Ce que j’ai construit :**
+- récupération des événements depuis l’**API open data de [data.loire-atlantique.fr](https://data.loire-atlantique.fr)** avec `fetch` ;
+- affichage dynamique des résultats par **manipulation du DOM** ;
+- **filtres par date et par thématique**, combinables, appliqués côté client en JavaScript.
+
+**Stack :** HTML5 · CSS3 · JavaScript (sans framework)
+*CSS réalisé avec l’aide d’un assistant IA, puis relu et adapté.*
+
+### [Pokémon Battler](https://github.com/galimvar/pokemon_java) · projet solo (TP) · *en cours*
+Simulateur de combats Pokémon en console, pour pratiquer la programmation orientée objet en Java.
+
+**Ce que j’ai construit :**
+- modélisation objet : **classe abstraite** `Pokemon` et **7 types** en sous-classes (Feu, Eau, Plante…) qui redéfinissent force, faiblesses et montée de niveau (**polymorphisme**) ;
+- **interface** `Dresseur` et classe abstraite commune, déclinées en 3 rôles (Explorateur, Apprenti, Maître d’arène) avec équipe limitée, badges et défenses d’arène ;
+- moteur de combat entre dresseurs, **exception personnalisée** (`EquipePleineException`) et validation des données ;
+- vérifications automatisées écrites à la main pour chaque étape du TP.
+
+**Prochaines étapes :** tests JUnit, `enum` pour les types, système d’attaques.
+**Stack :** Java 17 · Maven
 
 
 ## 📊 Statistiques GitHub
