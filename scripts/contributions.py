@@ -67,6 +67,7 @@ def language_shares(repositories, profile):
             continue  # this README and its script are not a project
         for edge in repository["languages"]["edges"]:
             name = edge["node"]["name"]
+            name = "SQL" if name in ("PLpgSQL", "PLSQL", "TSQL") else name
             sizes[name] = sizes.get(name, 0) + edge["size"]
     total = sum(sizes.values()) or 1
     ranked = sorted(sizes.items(), key=lambda item: item[1], reverse=True)
