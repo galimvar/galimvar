@@ -47,8 +47,16 @@ Pendant plus de dix ans, j’ai accompagné des groupes de jeunes pour qu’ils 
 
 <p><img width="100%" src="assets/ch-exploits.svg" alt="Projets" /></p>
 
-### [Vi’Assist](https://github.com/galimvar/viassist) · projet d’équipe (4 personnes)
-Application web qui centralise l’agenda et les échanges entre aidants et intervenants autour d’une personne en perte d’autonomie.
+<a href="https://github.com/galimvar/viassist">
+<picture>
+<source media="(max-width: 600px)" srcset="assets/projet-viassist-mobile.svg">
+<img width="100%" src="assets/projet-viassist.svg" alt="Vi’Assist, Projet d’équipe (4 personnes). Application web qui centralise l’agenda et les échanges entre aidants et intervenants autour d’une personne en perte d’autonomie." />
+</picture>
+</a>
+
+<p align="right">
+<a href="https://github.com/galimvar/viassist"><img height="36" src="assets/btn-code.svg" alt="Code de Vi’Assist" /></a>
+</p>
 
 <details>
 <summary>Voir le détail</summary>
@@ -64,8 +72,16 @@ Application web qui centralise l’agenda et les échanges entre aidants et inte
 
 </details>
 
-### [La Remise](https://github.com/Ekkrog/Adaremise) · projet d’équipe (3 personnes)
-Application de gestion pour les bénévoles d’une ressourcerie : suivi des objets, gestion des stocks et caisse avec remises.
+<a href="https://github.com/Ekkrog/Adaremise">
+<picture>
+<source media="(max-width: 600px)" srcset="assets/projet-remise-mobile.svg">
+<img width="100%" src="assets/projet-remise.svg" alt="La Remise, Projet d’équipe (3 personnes). Application de gestion pour les bénévoles d’une ressourcerie : suivi des objets, gestion des stocks et caisse avec remises." />
+</picture>
+</a>
+
+<p align="right">
+<a href="https://github.com/Ekkrog/Adaremise"><img height="36" src="assets/btn-code.svg" alt="Code de La Remise" /></a>
+</p>
 
 <details>
 <summary>Voir le détail</summary>
@@ -81,8 +97,17 @@ Application de gestion pour les bénévoles d’une ressourcerie : suivi des obj
 
 </details>
 
-### [Portfolio](https://github.com/galimvar/portfolio) · projet solo · [▶ Démo](https://remy-lagarre.netlify.app)
-Mon portfolio, avec deux modes de visite pour un même contenu : un accès direct et une aventure inspirée du jeu de rôle.
+<a href="https://github.com/galimvar/portfolio">
+<picture>
+<source media="(max-width: 600px)" srcset="assets/projet-portfolio-mobile.svg">
+<img width="100%" src="assets/projet-portfolio.svg" alt="Portfolio, Projet solo. Mon portfolio, avec deux modes de visite pour un même contenu : un accès direct et une aventure inspirée du jeu de rôle." />
+</picture>
+</a>
+
+<p align="right">
+<a href="https://github.com/galimvar/portfolio"><img height="36" src="assets/btn-code.svg" alt="Code de Portfolio" /></a>
+<a href="https://remy-lagarre.netlify.app"><img height="36" src="assets/btn-demo.svg" alt="Démo de Portfolio" /></a>
+</p>
 
 <details>
 <summary>Voir le détail</summary>
@@ -96,8 +121,17 @@ Mon portfolio, avec deux modes de visite pour un même contenu : un accès direc
 
 </details>
 
-### [AdaQuiz](https://github.com/galimvar/adaquiz) · projet en binôme · [▶ Démo](https://adaquiz-remy.netlify.app/)
-Un quiz Harry Potter pour les vrais fans : certaines questions sont difficiles si on n’a pas lu les livres.
+<a href="https://github.com/galimvar/adaquiz">
+<picture>
+<source media="(max-width: 600px)" srcset="assets/projet-adaquiz-mobile.svg">
+<img width="100%" src="assets/projet-adaquiz.svg" alt="AdaQuiz, Projet en binôme. Un quiz Harry Potter pour les vrais fans : certaines questions sont difficiles si on n’a pas lu les livres." />
+</picture>
+</a>
+
+<p align="right">
+<a href="https://github.com/galimvar/adaquiz"><img height="36" src="assets/btn-code.svg" alt="Code de AdaQuiz" /></a>
+<a href="https://adaquiz-remy.netlify.app/"><img height="36" src="assets/btn-demo.svg" alt="Démo de AdaQuiz" /></a>
+</p>
 
 <details>
 <summary>Voir le détail</summary>
@@ -112,8 +146,17 @@ Un quiz Harry Potter pour les vrais fans : certaines questions sont difficiles s
 
 </details>
 
-### [AdaDataviz](https://github.com/galimvar/adataviz) · projet solo · [▶ Démo](https://adataviz-remy.netlify.app/)
-Tous les événements culturels de Loire-Atlantique, filtrables par date et par thématique.
+<a href="https://github.com/galimvar/adataviz">
+<picture>
+<source media="(max-width: 600px)" srcset="assets/projet-adataviz-mobile.svg">
+<img width="100%" src="assets/projet-adataviz.svg" alt="AdaDataviz, Projet solo. Tous les événements culturels de Loire-Atlantique, filtrables par date et par thématique." />
+</picture>
+</a>
+
+<p align="right">
+<a href="https://github.com/galimvar/adataviz"><img height="36" src="assets/btn-code.svg" alt="Code de AdaDataviz" /></a>
+<a href="https://adataviz-remy.netlify.app/"><img height="36" src="assets/btn-demo.svg" alt="Démo de AdaDataviz" /></a>
+</p>
 
 <details>
 <summary>Voir le détail</summary>
@@ -129,8 +172,16 @@ Tous les événements culturels de Loire-Atlantique, filtrables par date et par 
 
 </details>
 
-### [Pokémon Battler](https://github.com/galimvar/pokemon_java) · projet solo (TP) · *en cours*
-Simulateur de combats Pokémon en console, pour pratiquer la programmation orientée objet en Java.
+<a href="https://github.com/galimvar/pokemon_java">
+<picture>
+<source media="(max-width: 600px)" srcset="assets/projet-pokemon-mobile.svg">
+<img width="100%" src="assets/projet-pokemon.svg" alt="Pokémon Battler, Projet solo (TP) · en cours. Simulateur de combats Pokémon en console, pour pratiquer la programmation orientée objet en Java." />
+</picture>
+</a>
+
+<p align="right">
+<a href="https://github.com/galimvar/pokemon_java"><img height="36" src="assets/btn-code.svg" alt="Code de Pokémon Battler" /></a>
+</p>
 
 <details>
 <summary>Voir le détail</summary>
