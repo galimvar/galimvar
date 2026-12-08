@@ -51,7 +51,7 @@ Application web qui centralise l’agenda et les échanges entre aidants et inte
 - **routes protégées côté React** (React Router) selon le rôle de l’utilisateur.
 
 **Stack :** React · Tailwind / DaisyUI · Node.js · Express · PostgreSQL
-→ [Mes pull requests (18)](https://github.com/galimvar/viassist/pulls?q=is%3Apr+author%3Agalimvar)
+→ [Mes pull requests (24)](https://github.com/galimvar/viassist/pulls?q=is%3Apr+author%3Agalimvar)
 
 ### [La Remise](https://github.com/Ekkrog/Adaremise) · projet en binôme
 Application de gestion pour les bénévoles d’une ressourcerie : suivi des objets, gestion des stocks et caisse avec remises.
