@@ -212,15 +212,8 @@ Pendant plus de dix ans, j’ai accompagné des groupes de jeunes pour qu’ils 
 
 <p><img width="100%" src="assets/ch-activite.svg" alt="Activité" /></p>
 
-<img width="100%" src="assets/contributions.svg" alt="Calendrier des contributions GitHub sur les douze derniers mois" />
+<img width="100%" src="assets/contributions.svg" alt="Activité GitHub sur douze mois : contributions, jours de code, pull requests et langages" />
 
-<details>
-<summary>Statistiques de contributions</summary>
-<br>
-<p align="center">
-<img alt="Série de contributions GitHub" src="https://streak-stats.demolab.com?user=galimvar&locale=fr&background=17141F&border=E0B04A&stroke=3A3350&ring=E0B04A&fire=E0B04A&currStreakNum=F3E9D2&sideNums=F3E9D2&currStreakLabel=5CC8B5&sideLabels=5CC8B5&dates=B9AFC9" />
-</p>
-</details>
 
 <br>
 
