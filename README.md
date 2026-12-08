@@ -54,12 +54,10 @@ Pendant plus de dix ans, j’ai accompagné des groupes de jeunes pour qu’ils 
 </picture>
 </a>
 
-<p align="right">
-<a href="https://github.com/galimvar/viassist"><img height="36" src="assets/btn-code.svg" alt="Code de Vi’Assist" /></a>
-</p>
+<a href="https://github.com/galimvar/viassist"><img align="right" height="36" src="assets/btn-code.svg" alt="Code de Vi’Assist" /></a>
 
 <details>
-<summary>Voir le détail</summary>
+<summary><b>Voir le détail</b></summary>
 <br>
 
 **Mon rôle :** j’ai conçu et développé l’authentification et la gestion des droits, de bout en bout :
@@ -72,6 +70,10 @@ Pendant plus de dix ans, j’ai accompagné des groupes de jeunes pour qu’ils 
 
 </details>
 
+<br clear="right">
+
+<img width="100%" src="assets/separateur.svg" alt="" />
+
 <a href="https://github.com/Ekkrog/Adaremise">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/projet-remise-mobile.svg">
@@ -79,12 +81,10 @@ Pendant plus de dix ans, j’ai accompagné des groupes de jeunes pour qu’ils 
 </picture>
 </a>
 
-<p align="right">
-<a href="https://github.com/Ekkrog/Adaremise"><img height="36" src="assets/btn-code.svg" alt="Code de La Remise" /></a>
-</p>
+<a href="https://github.com/Ekkrog/Adaremise"><img align="right" height="36" src="assets/btn-code.svg" alt="Code de La Remise" /></a>
 
 <details>
-<summary>Voir le détail</summary>
+<summary><b>Voir le détail</b></summary>
 <br>
 
 **Mon rôle :**
@@ -97,6 +97,10 @@ Pendant plus de dix ans, j’ai accompagné des groupes de jeunes pour qu’ils 
 
 </details>
 
+<br clear="right">
+
+<img width="100%" src="assets/separateur.svg" alt="" />
+
 <a href="https://github.com/galimvar/portfolio">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/projet-portfolio-mobile.svg">
@@ -104,13 +108,10 @@ Pendant plus de dix ans, j’ai accompagné des groupes de jeunes pour qu’ils 
 </picture>
 </a>
 
-<p align="right">
-<a href="https://github.com/galimvar/portfolio"><img height="36" src="assets/btn-code.svg" alt="Code de Portfolio" /></a>
-<a href="https://remy-lagarre.netlify.app"><img height="36" src="assets/btn-demo.svg" alt="Démo de Portfolio" /></a>
-</p>
+<a href="https://remy-lagarre.netlify.app"><img align="right" height="36" src="assets/btn-demo.svg" alt="Démo de Portfolio" /></a><a href="https://github.com/galimvar/portfolio"><img align="right" height="36" src="assets/btn-code.svg" alt="Code de Portfolio" /></a>
 
 <details>
-<summary>Voir le détail</summary>
+<summary><b>Voir le détail</b></summary>
 <br>
 
 **Mon rôle :** conception, choix techniques, identité visuelle et contenus ; écriture de la logique métier (filtres, carrousel, visite guidée) ; relecture et validation de chaque pull request.
@@ -121,6 +122,10 @@ Pendant plus de dix ans, j’ai accompagné des groupes de jeunes pour qu’ils 
 
 </details>
 
+<br clear="right">
+
+<img width="100%" src="assets/separateur.svg" alt="" />
+
 <a href="https://github.com/galimvar/adaquiz">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/projet-adaquiz-mobile.svg">
@@ -128,13 +133,10 @@ Pendant plus de dix ans, j’ai accompagné des groupes de jeunes pour qu’ils 
 </picture>
 </a>
 
-<p align="right">
-<a href="https://github.com/galimvar/adaquiz"><img height="36" src="assets/btn-code.svg" alt="Code de AdaQuiz" /></a>
-<a href="https://adaquiz-remy.netlify.app/"><img height="36" src="assets/btn-demo.svg" alt="Démo de AdaQuiz" /></a>
-</p>
+<a href="https://adaquiz-remy.netlify.app/"><img align="right" height="36" src="assets/btn-demo.svg" alt="Démo de AdaQuiz" /></a><a href="https://github.com/galimvar/adaquiz"><img align="right" height="36" src="assets/btn-code.svg" alt="Code de AdaQuiz" /></a>
 
 <details>
-<summary>Voir le détail</summary>
+<summary><b>Voir le détail</b></summary>
 <br>
 
 **Mon rôle :** j’ai développé le cœur du jeu en JavaScript vanilla :
@@ -146,6 +148,10 @@ Pendant plus de dix ans, j’ai accompagné des groupes de jeunes pour qu’ils 
 
 </details>
 
+<br clear="right">
+
+<img width="100%" src="assets/separateur.svg" alt="" />
+
 <a href="https://github.com/galimvar/adataviz">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/projet-adataviz-mobile.svg">
@@ -153,13 +159,10 @@ Pendant plus de dix ans, j’ai accompagné des groupes de jeunes pour qu’ils 
 </picture>
 </a>
 
-<p align="right">
-<a href="https://github.com/galimvar/adataviz"><img height="36" src="assets/btn-code.svg" alt="Code de AdaDataviz" /></a>
-<a href="https://adataviz-remy.netlify.app/"><img height="36" src="assets/btn-demo.svg" alt="Démo de AdaDataviz" /></a>
-</p>
+<a href="https://adataviz-remy.netlify.app/"><img align="right" height="36" src="assets/btn-demo.svg" alt="Démo de AdaDataviz" /></a><a href="https://github.com/galimvar/adataviz"><img align="right" height="36" src="assets/btn-code.svg" alt="Code de AdaDataviz" /></a>
 
 <details>
-<summary>Voir le détail</summary>
+<summary><b>Voir le détail</b></summary>
 <br>
 
 **Ce que j’ai construit :**
@@ -172,6 +175,10 @@ Pendant plus de dix ans, j’ai accompagné des groupes de jeunes pour qu’ils 
 
 </details>
 
+<br clear="right">
+
+<img width="100%" src="assets/separateur.svg" alt="" />
+
 <a href="https://github.com/galimvar/pokemon_java">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/projet-pokemon-mobile.svg">
@@ -179,12 +186,10 @@ Pendant plus de dix ans, j’ai accompagné des groupes de jeunes pour qu’ils 
 </picture>
 </a>
 
-<p align="right">
-<a href="https://github.com/galimvar/pokemon_java"><img height="36" src="assets/btn-code.svg" alt="Code de Pokémon Battler" /></a>
-</p>
+<a href="https://github.com/galimvar/pokemon_java"><img align="right" height="36" src="assets/btn-code.svg" alt="Code de Pokémon Battler" /></a>
 
 <details>
-<summary>Voir le détail</summary>
+<summary><b>Voir le détail</b></summary>
 <br>
 
 **Ce que j’ai construit :**
@@ -197,6 +202,17 @@ Pendant plus de dix ans, j’ai accompagné des groupes de jeunes pour qu’ils 
 **Stack :** Java 17 · Maven
 
 </details>
+
+<br clear="right">
+
+
+
+
+<br>
+
+<p><img width="100%" src="assets/ch-activite.svg" alt="Activité" /></p>
+
+<img width="100%" src="assets/contributions.svg" alt="Calendrier des contributions GitHub sur les douze derniers mois" />
 
 <details>
 <summary>Statistiques de contributions</summary>
